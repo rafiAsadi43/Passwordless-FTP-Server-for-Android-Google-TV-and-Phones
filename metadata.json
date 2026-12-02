@@ -1,0 +1,6 @@
+{
+  "name": "TV FTP Server",
+  "description": "Fast, LAN-accessible plain FTP server for Android TV with D-pad navigation and remote control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
